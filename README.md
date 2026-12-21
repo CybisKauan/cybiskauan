@@ -41,8 +41,9 @@ Um desenvolvedor focado em **Laravel, bots para Discord e front-end**. Gosto de 
 
 ## `> Projetos meus`
 
-- 🚧 **Projeto 01:** em breve.
-- 🚧 **Projeto 02:** em breve.
+- 🚧 **Projeto 01:** Electron-tree.
+- 🚧 **Projeto 02:** GitFetch.
+- 🚧 **Projeto 03:** 
 
 ## `> atividade no github`
 
