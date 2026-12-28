@@ -29,9 +29,9 @@ Um desenvolvedor focado em **Laravel, bots para Discord e front-end**. Gosto de 
 
 <!--START_SECTION:languages-->
 ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=github&logoColor=00F5D4)
+![HTML](https://img.shields.io/badge/HTML-111827?style=flat-square&logo=github&logoColor=00F5D4)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=github&logoColor=00F5D4)
 ![PHP](https://img.shields.io/badge/PHP-111827?style=flat-square&logo=github&logoColor=00F5D4)
-![HTML](https://img.shields.io/badge/HTML-111827?style=flat-square&logo=github&logoColor=00F5D4)
 ![CSS](https://img.shields.io/badge/CSS-111827?style=flat-square&logo=github&logoColor=00F5D4)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=github&logoColor=00F5D4)
 ![Blade](https://img.shields.io/badge/Blade-111827?style=flat-square&logo=github&logoColor=00F5D4)
